@@ -29,6 +29,14 @@ metricsgeneration/invalid_operation:
       metric2: metric2
       operation: invalid # invalid operation type
 
+metricsgeneration/missing_operation:
+  rules:
+    # missing operation for a calculate rule
+    - name: new_metric
+      type: calculate
+      metric1: metric1
+      metric2: metric2
+
 metricsgeneration/missing_new_metric:
   rules:
     # missing name

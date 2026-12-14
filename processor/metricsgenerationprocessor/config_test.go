@@ -77,6 +77,10 @@ func TestLoadConfig(t *testing.T) {
 			errorMessage: fmt.Sprintf("%q must be in %q", operationFieldName, operationTypeKeys()),
 		},
 		{
+			id:           component.NewIDWithName(metadata.Type, "missing_operation"),
+			errorMessage: fmt.Sprintf("missing required field %q for generation type %q", operationFieldName, calculate),
+		},
+		{
 			id:           component.NewIDWithName(metadata.Type, "matching_metric1"),
 			errorMessage: fmt.Sprintf("value of field %q may not match value of field %q", nameFieldName, metric1FieldName),
 		},

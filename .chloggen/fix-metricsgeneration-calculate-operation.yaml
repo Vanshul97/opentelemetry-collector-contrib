@@ -1,0 +1,11 @@
+change_type: bug_fix
+
+component: processor/metricsgeneration
+
+note: Reject `calculate` rules that do not set `operation` during config validation instead of silently skipping them at runtime.
+
+issues: [0]
+
+subtext:
+
+change_logs: [user]
